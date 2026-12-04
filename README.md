@@ -1,4 +1,4 @@
-# Hey, I'm Muhammad Fayas (`nothingxdev-top`)
+# Hey, I'm nothing (`nothingxdev-top`)
 
 Full-Stack Developer building **zero-fee fintech tools**, **Next.js web dashboards**, **Discord automation**, and **Linux/DevOps panels**.
 
