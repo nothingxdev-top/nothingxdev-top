@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:080809,45:351018,100:080809&text=NOTHINGXDEV&fontColor=FFFFFF&fontSize=52&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%E2%80%A2%20SYSTEMS%20%26%20AUTOMATION&descSize=13&descColor=E98B99&descAlignY=66" />
+<img width="100%" src="./assets/banner.svg" alt="NOTHINGXDEV Banner" />
 <a href="https://github.com/nothingxdev-top"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=E66B7B&center=true&vCenter=true&width=550&lines=Rust+Systems+%2F+Next.js+Dashboards;Discord+Architecture+%2F+Automation;Building+reliable+systems+that+scale." alt="Typing SVG" /> </a>
 <br/>
 </div>
