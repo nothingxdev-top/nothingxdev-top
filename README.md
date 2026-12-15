@@ -35,13 +35,6 @@
   </p>
 </details>
 
-<details>
-  <summary><b>📈 Click to Expand Activity Graph</b></summary>
-  <br />
-  <p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=nothingxdev-top&hide_border=true&bg_color=0d1117&color=ef4444&line=dc2626&point=ffffff&area=true" width="95%" alt="Activity Graph" />
-  </p>
-</details>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,50:dc2626,100:450a0a&height=100&section=footer" width="100%" />
