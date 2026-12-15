@@ -78,11 +78,6 @@ Zero-fee UPI payment gateway and Node.js SDK with Gmail credit-alert verificatio
 <img width="90%" src="https://streak-stats.demolab.com?user=nothingxdev-top&hide_border=true&background=080809&ring=EF4444&fire=DC2626&currStreakLabel=EF4444&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=F8FAFC&dates=94A3B8" />
 </div>
 
-### 05 — CONTRIBUTION ACTIVITY
-
-<div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nothingxdev-top&bg_color=080809&color=EF4444&line=DC2626&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
-</div>
 
 <div align="center">
 
