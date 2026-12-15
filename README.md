@@ -1,18 +1,19 @@
 <div align="center">
-<img width="100%" src="./assets/maki_banner.gif" alt="NOTHINGXDEV Banner" />
-<a href="https://github.com/nothingxdev-top"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=E66B7B&center=true&vCenter=true&width=550&lines=Rust+Systems+%2F+Next.js+Dashboards;Discord+Architecture+%2F+Automation;Building+reliable+systems+that+scale." alt="Typing SVG" /> </a>
+<img width="100%" src="./assets/maki_banner.gif" alt="NOTHINGXDEV" />
 <br/>
+<a href="https://github.com/nothingxdev-top">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2600&pause=800&color=EF4444&center=true&vCenter=true&width=650&lines=NOTHINGXDEV+%E2%80%A2+FULL-STACK+DEVELOPER;RUST+SYSTEMS+%2F+NEXT.JS+DASHBOARDS;DISCORD+ARCHITECTURE+%2F+AUTOMATION" alt="Typing SVG" />
+</a>
+<br/>
+<img src="https://img.shields.io/badge/RUST-SYSTEMS-DC2626?style=for-the-badge&logo=rust&logoColor=white&labelColor=09090B" />
+<img src="https://img.shields.io/badge/NEXT.JS-REACT-DC2626?style=for-the-badge&logo=next.js&logoColor=white&labelColor=09090B" />
+<img src="https://img.shields.io/badge/DISCORD-ENGINES-DC2626?style=for-the-badge&logo=discord&logoColor=white&labelColor=09090B" />
 </div>
 
 ### 01 — ABOUT ME
 
 Full-stack developer focused on Rust systems, Next.js dashboards, Discord architecture, and automation.
 I build fast, reliable backend systems, real-time Discord infrastructure, and clean web dashboards.
-I enjoy solving complex engineering problems, designing efficient systems, and turning ideas into practical software.
-Building backend systems and developer tools.
-Developing modern web dashboards.
-Creating Discord infrastructure and automation.
-Exploring system architecture and deployment workflows.
 
 ### 02 — TECHNOLOGY STACK
 
@@ -71,16 +72,16 @@ Zero-fee UPI payment gateway and Node.js SDK with Gmail credit-alert verificatio
 ### 04 — GITHUB STATISTICS
 
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nothingxdev-top&show_icons=true&hide_border=true&bg_color=080809&title_color=E66B7B&icon_color=E66B7B&text_color=C8C1C5" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nothingxdev-top&layout=compact&hide_border=true&bg_color=080809&title_color=E66B7B&text_color=C8C1C5" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nothingxdev-top&show_icons=true&hide_border=true&bg_color=080809&title_color=EF4444&icon_color=DC2626&text_color=F8FAFC" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nothingxdev-top&layout=compact&hide_border=true&bg_color=080809&title_color=EF4444&text_color=F8FAFC" />
 <br/>
-<img width="90%" src="https://streak-stats.demolab.com?user=nothingxdev-top&hide_border=true&background=080809&ring=E66B7B&fire=E66B7B&currStreakLabel=E66B7B&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C8C1C5&dates=888888" />
+<img width="90%" src="https://streak-stats.demolab.com?user=nothingxdev-top&hide_border=true&background=080809&ring=EF4444&fire=DC2626&currStreakLabel=EF4444&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=F8FAFC&dates=94A3B8" />
 </div>
 
 ### 05 — CONTRIBUTION ACTIVITY
 
 <div align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nothingxdev-top&bg_color=080809&color=E66B7B&line=8B2635&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nothingxdev-top&bg_color=080809&color=EF4444&line=DC2626&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity" />
 </div>
 
 <div align="center">
@@ -91,5 +92,5 @@ Zero-fee UPI payment gateway and Node.js SDK with Gmail credit-alert verificatio
 
 <sub>FULL-STACK DEVELOPMENT · SYSTEMS · DISCORD · AUTOMATION</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:080809,50:8B2635,100:080809&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:450A0A,50:DC2626,100:EF4444&section=footer" />
 </div>
