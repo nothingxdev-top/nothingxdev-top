@@ -1,5 +1,5 @@
 <div align="center">
-<img width="100%" src="./assets/banner.jpg" alt="NOTHINGXDEV Banner" />
+<img width="100%" src="./assets/maki_banner.gif" alt="NOTHINGXDEV Banner" />
 <a href="https://github.com/nothingxdev-top"> <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=E66B7B&center=true&vCenter=true&width=550&lines=Rust+Systems+%2F+Next.js+Dashboards;Discord+Architecture+%2F+Automation;Building+reliable+systems+that+scale." alt="Typing SVG" /> </a>
 <br/>
 </div>
