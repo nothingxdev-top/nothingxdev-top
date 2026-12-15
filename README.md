@@ -8,6 +8,9 @@
 <img src="https://img.shields.io/badge/RUST-SYSTEMS-DC2626?style=for-the-badge&logo=rust&logoColor=white&labelColor=09090B" />
 <img src="https://img.shields.io/badge/NEXT.JS-REACT-DC2626?style=for-the-badge&logo=next.js&logoColor=white&labelColor=09090B" />
 <img src="https://img.shields.io/badge/DISCORD-ENGINES-DC2626?style=for-the-badge&logo=discord&logoColor=white&labelColor=09090B" />
+<br/>
+<a href="https://www.vynoxis.bond"><img src="https://img.shields.io/badge/WEBSITE-VYNOXIS.BOND-EF4444?style=for-the-badge&logo=vercel&logoColor=white&labelColor=09090B" /></a>
+<a href="https://discord.com/oauth2/authorize?client_id=1538998769729671269&permissions=8&integration_type=0&scope=bot+applications.commands"><img src="https://img.shields.io/badge/INVITE-VYNOXIS_BOT-DC2626?style=for-the-badge&logo=discord&logoColor=white&labelColor=09090B" /></a>
 </div>
 
 ### 01 — ABOUT ME
