@@ -71,10 +71,10 @@ Zero-fee UPI payment gateway and Node.js SDK with Gmail credit-alert verificatio
 ### 04 — GITHUB STATISTICS
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nothingxdev-top&show_icons=true&hide_border=true&bg_color=080809&title_color=E66B7B&icon_color=E66B7B&text_color=C8C1C5" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nothingxdev-top&layout=compact&hide_border=true&bg_color=080809&title_color=E66B7B&text_color=C8C1C5" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nothingxdev-top&show_icons=true&hide_border=true&bg_color=080809&title_color=E66B7B&icon_color=E66B7B&text_color=C8C1C5" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nothingxdev-top&layout=compact&hide_border=true&bg_color=080809&title_color=E66B7B&text_color=C8C1C5" />
 <br/>
-<img width="90%" src="https://streak-stats.demolab.com?user=nothingxdev-top&hide_border=true&background=080809&ring=E66B7B&fire=E66B7B&currStreakLabel=E66B7B&sideLabels=C8C1C5&dates=888888" />
+<img width="90%" src="https://streak-stats.demolab.com?user=nothingxdev-top&hide_border=true&background=080809&ring=E66B7B&fire=E66B7B&currStreakLabel=E66B7B&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C8C1C5&dates=888888" />
 </div>
 
 ### 05 — CONTRIBUTION ACTIVITY
