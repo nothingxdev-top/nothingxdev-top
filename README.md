@@ -25,9 +25,7 @@
 <details open>
   <summary><b>🏆 Click to Toggle Trophies &amp; GitHub Stats</b></summary>
   <br />
-  <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=nothingxdev-top&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" alt="Trophies" />
-  </p>
+
   <p align="center">
     <img src="https://github-readme-stats.vercel.app/api?username=nothingxdev-top&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=dc2626&text_color=f8fafc" height="165" alt="GitHub Stats" />
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nothingxdev-top&layout=compact&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=f8fafc" height="165" alt="Top Languages" />
