@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2400&pause=800&color=EF4444&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+nothingxdev+%F0%9F%94%A5;Exploring+Code%2C+Design+%26+Automation;Always+Building+Something+New" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2400&pause=800&color=EF4444&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+nothingxdev+;Exploring+Code%2C+Design+%26+Automation;Always+Building+Something+New" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 ---
 
 <details open>
-  <summary><b>⚡ Click to Toggle Tech Stack</b></summary>
+  <summary><b>Click to Toggle Tech Stack</b></summary>
   <br />
   <p align="center">
     <img src="https://skillicons.dev/icons?i=ts,js,rust,nextjs,react,nodejs,mongodb,redis,tailwind,docker,git,linux&perline=6" alt="Tech Stack" />
@@ -23,7 +23,7 @@
 </details>
 
 <details open>
-  <summary><b>🏆 Click to Toggle Trophies &amp; GitHub Stats</b></summary>
+  <summary><b>Click to Toggle Trophies &amp; GitHub Stats</b></summary>
   <br />
 
   <p align="center">
