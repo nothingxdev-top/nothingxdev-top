@@ -18,32 +18,36 @@
 
 ---
 
-### Tech Stack
+<details open>
+  <summary><b>⚡ Click to Toggle Tech Stack</b></summary>
+  <br />
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=ts,js,rust,nextjs,react,nodejs,mongodb,redis,tailwind,docker,git,linux&perline=6" alt="Tech Stack" />
+  </p>
+</details>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,rust,nextjs,react,nodejs,mongodb,redis,tailwind,docker,git,linux&perline=6" alt="Tech Stack" />
-</p>
+<details open>
+  <summary><b>🏆 Click to Toggle Trophies &amp; GitHub Stats</b></summary>
+  <br />
+  <p align="center">
+    <img src="https://github-profile-trophy.vercel.app/?username=nothingxdev-top&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" alt="Trophies" />
+  </p>
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=nothingxdev-top&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=dc2626&text_color=f8fafc" height="165" alt="GitHub Stats" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nothingxdev-top&layout=compact&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=f8fafc" height="165" alt="Top Languages" />
+  </p>
+  <p align="center">
+    <img src="https://streak-stats.demolab.com?user=nothingxdev-top&theme=tokyonight&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&sideLabels=f8fafc&dates=94a3b8" alt="GitHub Streak" />
+  </p>
+</details>
 
----
-
-### GitHub Stats & Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=nothingxdev-top&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1" alt="Trophies" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nothingxdev-top&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=dc2626&text_color=f8fafc" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nothingxdev-top&layout=compact&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=f8fafc" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nothingxdev-top&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&sideLabels=f8fafc&dates=94a3b8" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nothingxdev-top&hide_border=true&bg_color=0d1117&color=ef4444&line=dc2626&point=ffffff&area=true" width="95%" alt="Activity Graph" />
-</p>
+<details>
+  <summary><b>📈 Click to Expand Activity Graph</b></summary>
+  <br />
+  <p align="center">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=nothingxdev-top&hide_border=true&bg_color=0d1117&color=ef4444&line=dc2626&point=ffffff&area=true" width="95%" alt="Activity Graph" />
+  </p>
+</details>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,50:dc2626,100:450a0a&height=100&section=footer" width="100%" />
