@@ -11,10 +11,6 @@
   <a href="https://discord.com/users/1537159174377439232"><img src="https://img.shields.io/badge/Discord-Connect-dc2626?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </p>
 
-<p align="center">
-  <img src="https://media.tenor.com/2roX3uxz_68AAAAC/cat-space.gif" width="240" alt="Animated GIF 1" />
-  <img src="https://media.tenor.com/NOYF3f82b_gAAAAC/programmer.gif" width="240" alt="Animated GIF 2" />
-</p>
 
 ---
 
