@@ -1,41 +1,53 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:450a0a,50:dc2626,100:ef4444&height=200&section=header&text=nothingxdev&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Welcome%20to%20My%20Profile&descAlignY=64&descSize=16" width="100%" />
+  <img src="./assets/banner.svg" width="100%" alt="nothingxdev banner" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2400&pause=800&color=EF4444&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+nothingxdev+;Exploring+Code%2C+Design+%26+Automation;Always+Building+Something+New" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/Role-Full--Stack_Developer-dc2626?style=for-the-badge&labelColor=18181b" alt="Role" />
+  <img src="https://img.shields.io/badge/Focus-Systems_%26_Web-dc2626?style=for-the-badge&labelColor=18181b" alt="Focus" />
+  <img src="https://img.shields.io/badge/Mindset-Code_•_Build_•_Learn-dc2626?style=for-the-badge&labelColor=18181b" alt="Mindset" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nothingxdev-top&label=Profile%20Views&color=dc2626&style=for-the-badge" alt="Profile Views" />
-  <a href="https://discord.com/users/1537159174377439232"><img src="https://img.shields.io/badge/Discord-Connect-dc2626?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/nothingxdev-top?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-ef4444?style=for-the-badge&logo=github&logoColor=white&labelColor=18181b" alt="Repositories" /></a>
+  <a href="https://discord.com/users/1537159174377439232"><img src="https://img.shields.io/badge/Discord-Connect-ef4444?style=for-the-badge&logo=discord&logoColor=white&labelColor=18181b" alt="Discord" /></a>
+  <a href="https://www.vynoxis.bond"><img src="https://img.shields.io/badge/Website-vynoxis.bond-ef4444?style=for-the-badge&logo=vercel&logoColor=white&labelColor=18181b" alt="Website" /></a>
 </p>
-
 
 ---
 
-<details open>
-  <summary><b>Click to Toggle Tech Stack</b></summary>
-  <br />
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=ts,js,rust,nextjs,react,nodejs,mongodb,redis,tailwind,docker,git,linux&perline=6" alt="Tech Stack" />
-  </p>
-</details>
+### About Me
 
-<details open>
-  <summary><b>Click to Toggle Trophies &amp; GitHub Stats</b></summary>
-  <br />
+I build fast, reliable backend systems, real-time Discord infrastructure, and clean web dashboards. Focused on Rust, TypeScript, Next.js, and automated workflows.
 
-  <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=nothingxdev-top&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=dc2626&text_color=f8fafc" height="165" alt="GitHub Stats" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nothingxdev-top&layout=compact&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=f8fafc" height="165" alt="Top Languages" />
-  </p>
-  <p align="center">
-    <img src="https://streak-stats.demolab.com?user=nothingxdev-top&theme=tokyonight&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&sideLabels=f8fafc&dates=94a3b8" alt="GitHub Streak" />
-  </p>
-</details>
+---
 
+### Tech Stack
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,50:dc2626,100:450a0a&height=100&section=footer" width="100%" />
-</div>
+**Languages & Markup**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,rust,html,css" alt="Languages" />
+</p>
+
+**Frameworks & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,mongodb,redis,tailwind" alt="Frameworks" />
+</p>
+
+**Tools & Infrastructure**
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,docker,linux" alt="Tools" />
+</p>
+
+---
+
+### GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nothingxdev-top&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=dc2626&text_color=f8fafc" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nothingxdev-top&layout=compact&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=f8fafc" height="165" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nothingxdev-top&hide_border=true&background=0d1117&ring=ef4444&fire=dc2626&currStreakLabel=ef4444&sideLabels=f8fafc&dates=94a3b8" alt="GitHub Streak" />
+</p>
